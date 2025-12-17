@@ -1,0 +1,28 @@
+{
+"type": "FeatureCollection",
+"name": "Ecole",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "osm_id": "3421542685", "code": 2082, "fclass": "school", "name": "Collége Privé Dabakh" }, "geometry": { "type": "Point", "coordinates": [ -17.0846944, 14.6434363 ] } },
+{ "type": "Feature", "properties": { "osm_id": "3421542690", "code": 2082, "fclass": "school", "name": "Ecole Coranique" }, "geometry": { "type": "Point", "coordinates": [ -17.0917045, 14.6118332 ] } },
+{ "type": "Feature", "properties": { "osm_id": "3421542691", "code": 2082, "fclass": "school", "name": "Ecole Coranique" }, "geometry": { "type": "Point", "coordinates": [ -17.0863361, 14.6388318 ] } },
+{ "type": "Feature", "properties": { "osm_id": "3421562894", "code": 2082, "fclass": "school", "name": "Ecole primaire Diass 3" }, "geometry": { "type": "Point", "coordinates": [ -17.0839456, 14.6487181 ] } },
+{ "type": "Feature", "properties": { "osm_id": "3421562895", "code": 2082, "fclass": "school", "name": "Ecole Privée primaire Dabakh" }, "geometry": { "type": "Point", "coordinates": [ -17.0837748, 14.6428455 ] } },
+{ "type": "Feature", "properties": { "osm_id": "3421562897", "code": 2082, "fclass": "school", "name": "Ecole Arabe" }, "geometry": { "type": "Point", "coordinates": [ -17.1045869, 14.6274126 ] } },
+{ "type": "Feature", "properties": { "osm_id": "3421562898", "code": 2082, "fclass": "school", "name": "Ecole primaire Tack" }, "geometry": { "type": "Point", "coordinates": [ -17.0911406, 14.6077176 ] } },
+{ "type": "Feature", "properties": { "osm_id": "4550825596", "code": 2082, "fclass": "school", "name": "École de Louly Mbafaye" }, "geometry": { "type": "Point", "coordinates": [ -16.8709892, 14.4350411 ] } },
+{ "type": "Feature", "properties": { "osm_id": "4721091489", "code": 2082, "fclass": "school", "name": "Ecole Elementaire de Mballing" }, "geometry": { "type": "Point", "coordinates": [ -16.9435044, 14.3799524 ] } },
+{ "type": "Feature", "properties": { "osm_id": "5180260865", "code": 2082, "fclass": "school", "name": "Château d'Eau Nord" }, "geometry": { "type": "Point", "coordinates": [ -16.98085, 14.4250164 ] } },
+{ "type": "Feature", "properties": { "osm_id": "5538173822", "code": 2082, "fclass": "school", "name": "école privé Therno Cheick" }, "geometry": { "type": "Point", "coordinates": [ -16.9962583, 14.4443646 ] } },
+{ "type": "Feature", "properties": { "osm_id": "7075445256", "code": 2082, "fclass": "school", "name": "Diass Excellence School" }, "geometry": { "type": "Point", "coordinates": [ -17.0829573, 14.6410719 ] } },
+{ "type": "Feature", "properties": { "osm_id": "8044449970", "code": 2082, "fclass": "school", "name": "Institut René Merceron" }, "geometry": { "type": "Point", "coordinates": [ -16.9923633, 14.4369621 ] } },
+{ "type": "Feature", "properties": { "osm_id": "8192211450", "code": 2082, "fclass": "school", "name": "École élémentaire Oumar Gueye" }, "geometry": { "type": "Point", "coordinates": [ -16.9611812, 14.4155608 ] } },
+{ "type": "Feature", "properties": { "osm_id": "8192256071", "code": 2082, "fclass": "school", "name": "École élémentaire Cheikh Ahmadou Lo" }, "geometry": { "type": "Point", "coordinates": [ -16.9646667, 14.4180118 ] } },
+{ "type": "Feature", "properties": { "osm_id": "8192256973", "code": 2082, "fclass": "school", "name": "Cours Privés les Formateurs" }, "geometry": { "type": "Point", "coordinates": [ -16.9599177, 14.41545 ] } },
+{ "type": "Feature", "properties": { "osm_id": "8821356709", "code": 2082, "fclass": "school", "name": "École élémentaire Ndiémane" }, "geometry": { "type": "Point", "coordinates": [ -16.8483723, 14.3077365 ] } },
+{ "type": "Feature", "properties": { "osm_id": "8821365774", "code": 2082, "fclass": "school", "name": "École élémentaire Malicounda  Bambara" }, "geometry": { "type": "Point", "coordinates": [ -16.96503, 14.4635167 ] } },
+{ "type": "Feature", "properties": { "osm_id": "8821375993", "code": 2082, "fclass": "school", "name": "École élémentaire de Mbouléme" }, "geometry": { "type": "Point", "coordinates": [ -16.8941483, 14.3854833 ] } },
+{ "type": "Feature", "properties": { "osm_id": "11538221934", "code": 2082, "fclass": "school", "name": null }, "geometry": { "type": "Point", "coordinates": [ -16.9672103, 14.4251509 ] } },
+{ "type": "Feature", "properties": { "osm_id": "11881102545", "code": 2082, "fclass": "school", "name": null }, "geometry": { "type": "Point", "coordinates": [ -17.0590607, 14.5675649 ] } }
+]
+}
